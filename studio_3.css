@@ -1,0 +1,339 @@
+/* The contact and Sign up Form */
+.section-8{
+   background-color: white;
+   height: 48rem;
+}
+
+.info-text-holder{
+   text-align: center;
+   padding-top: 6rem;
+}
+.info-text-holder h4{
+   background-color: rgba(247, 188, 80, 0.5);
+   color: rgb(114, 69, 5);
+   width: 8rem;
+   height: 1.5rem;
+   text-align: center;
+   border-radius: 20px;
+   padding-top: 3px;
+   margin-left: 39rem;
+}
+
+.info-text-holder h2{
+   font-size: 45px;
+   margin-top: 20px;
+}
+
+.info-text-holder p{
+   font-size: 20px;
+   color: rgba(0, 0, 0, 0.616);
+   margin-top: 5px;
+}
+
+.signup{
+   display:flex;
+   margin-top: 5rem;
+}
+
+.signup form{
+   display: grid;
+   grid-template-columns: auto auto; 
+   grid-template-areas: 
+   "name email"
+   "phone options"
+   "info-text info-text";
+   grid-gap: 25px;
+   margin-left: 8rem;
+}
+
+form div.name{
+   grid-area: name;
+}
+
+form div.email{
+   grid-area: email;
+}
+
+form div.phone{
+   grid-area: phone;
+}
+
+form div.options{
+   grid-area: options;
+}
+
+form div.info-text{
+   grid-area: info-text;
+}
+
+form label{
+   font-size: 1rem;
+   margin-left: 0.5rem;
+}
+
+form input{
+   width: 19rem;
+   height: 2.7rem;
+   border-radius: 15px;
+   border-color: rgba(0, 0, 0, 0.267);
+   border-width: 1px;
+   padding-left: 1rem;
+   font-size: 13px;
+}
+
+input:focus{
+   border: 1px solid rgb(255, 171, 62);
+   outline: none;
+   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.384);
+}
+
+form .options select{
+   width: 19rem;
+   height: 2.7rem;
+   border-radius: 15px;
+   border-color: rgba(0, 0, 0, 0.267);
+   border-width: 1px;
+   padding-left: 1rem;
+   font-size: 13px;
+}
+
+.options select:focus{
+   border: 1px solid rgb(255, 171, 62);
+   outline: none;
+   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.384);
+}
+
+
+.info-text label{
+   font-size: 1rem;
+   margin-left: 0.5;
+}
+
+.info-text textarea{
+   height: 8rem;
+   width: 40rem;
+   border-radius: 10px;
+   padding: 15px;
+   border-color: rgba(0, 0, 0, 0.267);
+   border-width: 1px;
+   font-size: 13px;
+}
+
+.info-text textarea:focus{
+   border: 1px solid rgb(255, 171, 62);
+   outline: none;
+   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.384);
+}
+
+.info-text button{
+   background-color: rgb(255, 171, 62);
+   color: white;
+   margin-top: 2rem;
+   width: 160px;
+   height: 40px;
+   border-radius: 35px;
+   border: solid 0.1px whitesmoke;
+   font-size: 15px;
+   font-weight: 50px;
+   text-align: center;
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 
+   'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, 
+   sans-serif;
+}
+
+.info-text button:hover{
+   background-color: rgb(167, 108, 32);
+   box-shadow: 0 5px 8px rgba(22, 22, 22, 0.185);
+}
+
+/* Contacts info  */
+.contact{
+   margin-left: 4.5rem;
+}
+
+.contact .call{
+   display: flex;
+   gap: 1.5rem;
+}
+
+.contact .mail{
+   display: flex;
+   gap: 1.5rem;
+   margin-top: 1.2rem;
+}
+
+.contact .location{
+   display: flex;
+   gap: 1rem;
+   margin-top: 1.2rem;
+}
+
+.contact .img{
+   background-color: rgba(247, 189, 80, 0.301);
+   border-radius: 10px;
+   height: 2.5rem;
+   width: 2.5rem;
+   padding: 7.5px;
+}
+
+.contact p{
+   font-size: 18px;
+}
+
+.contact p .contact-info{
+   font-size: 14px;
+   color: rgba(0, 0, 0, 0.712);
+}
+
+.avail{
+   background-color: rgba(247, 189, 80, 0.171);
+   margin-top: 2.1rem;  
+   width: 30rem;
+   height: 10rem;
+   padding-top: 1.2rem;
+   padding-left: 2rem;
+   border-radius: 20px;
+   border: 1px solid rgba(247, 189, 80, 0.829);
+}
+
+table td{
+   padding-top: 10px;
+   color: rgba(0, 0, 0, 0.712);
+}
+
+table .time{
+   padding-left: 12rem;
+   padding-top: 10px;
+   color: black;
+}
+
+.footer {
+  background-color: #0d1117; /* Dark background */
+  color: #ffffff;
+  padding: 60px 20px 20px;
+  margin-top: 0rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.footer-col {
+  flex: 1;
+  min-width: 200px;
+  margin-bottom: 30px;
+  margin-left: 3rem;
+}
+
+.footer-col p{
+   margin-top: 15px;
+}
+
+.brand {
+  font-size: 24px;
+  color: #d4af37; /* Gold accent */
+  margin-bottom: 15px;
+}
+
+.footer-col h3 {
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  color: #d4af37;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col a {
+  color: #cccccc;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-col a:hover {
+  color: #ffffff;
+}
+
+.footer-bottom {
+  border-top: 1px solid #333;
+  margin-top: 40px;
+  margin-right: 5rem;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #777;
+}
+
+.bottom-links{
+   display: flex;
+   gap: 1.3rem;
+}
+
+.bottom-links a{
+   text-decoration: none;
+   color: white;
+}
+
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .info-text-holder h4 {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .signup {
+    flex-direction: column;
+    align-items: center;
+  }
+  .signup form {
+    grid-template-columns: auto;
+    grid-template-areas:
+      "name"
+      "email"
+      "phone"
+      "options"
+      "info-text";
+    margin-left: 0;
+  }
+  form input, form .options select {
+    width: 100%;
+  }
+  .info-text textarea {
+    width: 100%;
+  }
+  .contact {
+    margin-left: 0;
+    margin-top: 2rem;
+  }
+  .avail {
+    width: 100%;
+  }
+}
+
+@media (max-width: 1200px) {
+  /* Adjust styles for large desktops */
+}
+
+@media (max-width: 992px) {
+  /* Adjust styles for desktops */
+}

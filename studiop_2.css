@@ -1,0 +1,854 @@
+/* Process of working  */
+.section-4{
+    background-color: white;
+    height: 75rem;
+}
+.section-4 .sect-4-text-holder{
+    text-align: center;
+    padding-top: 1rem;
+}
+.section-4 .sect-4-text-holder h4{
+    background-color: rgba(247, 188, 80, 0.5);
+    color: rgb(114, 69, 5);
+    width: 6.5rem;
+    height: 1.5rem;
+    text-align: center;
+    border-radius: 20px;
+    padding-top: 3px;
+    margin-top: 6.5rem;
+    margin-left: 39rem;
+}
+
+.section-4 .sect-4-text-holder h2{
+    font-size: 50px;
+    margin-top: 20px;
+}
+
+.section-4 .sect-4-text-holder p{
+    font-size: 20px;
+    color: rgba(0, 0, 0, 0.616);
+    margin-top: 5px;
+}
+
+
+/* Work Process */
+.works{
+    margin-top: 5rem;
+    margin-left: 20rem;
+    display: flex;
+}
+
+
+/* The first roll of process */
+.roll-1-work{
+    margin-top: 2rem;
+    padding-top: 1.7rem;
+    border-right: groove rgba(0, 0, 0, 0.281);
+    border-right-width: 1px;
+    margin-left: 1rem;
+    width: 24rem;
+    height: 42rem;
+}
+
+.works .process-1 h1{
+    height: 60px;
+    width: 60px;
+    border-radius: 50px;
+    background-color: rgb(255, 171, 62);
+    color: aliceblue;
+    text-align: center;
+    padding-top: 2px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 45px;
+    box-shadow: 0px 10px wheat;
+    margin-left: 7rem;
+}
+
+.process-1 .text-1{
+    margin-top: 5rem;
+}
+
+.process-1 .text-1 h3{
+    color: black;
+    font-size: 28px;
+}
+
+.process-1 .text-1 p{
+    width: 22rem;
+    align-items: start;
+    text-align: left;
+    color: rgba(0, 0, 0, 0.616);
+    font-size: 19px;
+    margin-top: 6px;
+}
+
+.process-2{
+    margin-top: 6rem;
+}
+
+.works .process-2 h1{
+    height: 60px;
+    width: 60px;
+    border-radius: 50px;
+    background-color: rgb(255, 171, 62);
+    color: aliceblue;
+    text-align: center;
+    padding-top: 2px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 45px;
+    box-shadow: 0px 10px wheat;
+    margin-left: 7rem;
+}
+
+
+.process-2 .text-2{
+    margin-top: 4rem;
+}
+
+.process-2 .text-2 h3{
+    color: black;
+    font-size: 28px;
+}
+
+.process-2 .text-2 p{
+    width: 30rem;
+    align-items: start;
+    text-align: left;
+    color: rgba(0, 0, 0, 0.616);
+    font-size: 19px;
+    margin-top: 6px;
+}
+
+/* The second roll of process */
+.roll-2-work{
+    margin-top: 1.5rem;
+    margin-left: 4rem;
+}
+
+.text-3 h3{
+    color: black;
+    font-size: 28px;
+}
+
+.text-3 p{
+    width: 27rem;
+    align-items: start;
+    text-align: left;
+    color: rgba(0, 0, 0, 0.616);
+    font-size: 19px;
+    margin-top: 6px;
+}
+
+.text-3 .process-3{
+    margin-top: 6.5rem;
+}
+
+.text-3 .process-3 h1{
+    height: 60px;
+    width: 60px;
+    border-radius: 50px;
+    background-color: rgb(255, 171, 62);
+    color: aliceblue;
+    text-align: center;
+    padding-top: 2px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 45px;
+    box-shadow: 0px 10px wheat;
+    margin-left: 7rem;
+}
+
+.text-4{
+    margin-top: 5rem;
+}
+
+.text-4 h3{
+    color: black;
+    font-size: 28px;
+}
+
+.text-4 p{
+    width: 24rem;
+    align-items: start;
+    text-align: left;
+    color: rgba(0, 0, 0, 0.616);
+    font-size: 19px;
+    margin-top: 6px;
+}
+
+.text-4 .process-4{
+    margin-top: 5rem;
+}
+
+.text-4 .process-4 h1{
+    height: 60px;
+    width: 60px;
+    border-radius: 50px;
+    background-color: rgb(255, 171, 62);
+    color: aliceblue;
+    text-align: center;
+    padding-top: 2px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 45px;
+    box-shadow: 0px 10px wheat;
+    margin-left: 7rem;
+}
+
+/* Feedbacks from clients  */
+.section-5{
+    background-color: whitesmoke;
+    height: 54rem;
+}
+.section-5 .sect-5-text-holder{
+    text-align: center;
+    padding-top: 1rem;
+}
+.section-5 .sect-5-text-holder h4{
+    background-color: rgba(247, 188, 80, 0.5);
+    color: rgb(114, 69, 5);
+    width: 8.5rem;
+    height: 2rem;
+    text-align: center;
+    border-radius: 20px;
+    padding-top: 6px;
+    margin-top: 6.5rem;
+    margin-left: 39rem;
+}
+
+.section-5 .sect-5-text-holder h2{
+    font-size: 50px;
+    margin-top: 20px;
+}
+
+.section-5 .sect-5-text-holder p{
+    font-size: 20px;
+    color: rgba(0, 0, 0, 0.616);
+    margin-top: 7px;
+}
+
+/* List of feedbacks from different clients */
+.feedback-container{
+    margin-top: 6.5rem;
+}
+
+.feedback-container .feedbacks{
+    display: flex;
+    gap: 1.5rem;
+    margin-left: 1.7rem;
+}
+
+/* First feedback */
+.feedback-1{
+    border: groove (0, 0, 0, 0.055);
+    border-width: 1px;
+    width: 26rem;
+    height: 18rem;
+    padding-top: 1rem;
+    border-radius: 25px;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.616);
+}
+
+.rate-star-1 h2{
+    color: rgb(255, 171, 62);
+    margin-bottom: 15px;
+    margin-left: 2rem;
+}
+
+.feedback-1 p{
+    text-align: justify;
+    width: 23rem;
+    margin-top: 2rem;
+    margin-left: 1.8rem;
+    font-size: 20px;
+    color: rgba(0, 0, 0, 0.616);
+}
+
+.feedback-1 .name-1 .location{
+    font-size: 15px;
+    color: rgba(0, 0, 0, 0.616);
+}
+.name-1{
+    margin-top: 20px;
+    padding-left: 1.8rem;
+    padding-top: 0.5rem;
+    border-top: groove rgba(0, 0, 0, 0.062);
+    border-width: 1.8px;
+    font-size: 1.2rem;
+    color: rgb(255, 171, 62);
+} 
+
+/* Second Feedback */
+.feedback-2{
+    border: groove rgba(0, 0, 0, 0.055);
+    border-width: 1px;
+    width: 26rem;
+    height: 18rem;
+    padding-top: 1rem;
+    border-radius: 25px;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.616);
+}
+
+.rate-star-2 h2{
+    color: rgb(255, 171, 62);
+    margin-bottom: 15px;
+    margin-left: 2rem;
+}
+
+.feedback-2 p{
+    text-align: justify;
+    width: 23rem;
+    margin-top: 2rem;
+    margin-left: 1.8rem;
+    font-size: 20px;
+    color: rgba(0, 0, 0, 0.616);
+}
+
+.feedback-2 .name-2 .location{
+    font-size: 15px;
+    color: rgba(0, 0, 0, 0.616);
+}
+.name-2{
+    margin-top: 20px;
+    padding-left: 1.8rem;
+    padding-top: 0.5rem;
+    border-top: groove rgba(0, 0, 0, 0.062);
+    border-width: 1.8px;
+    font-size: 1.2rem;
+    color: rgb(255, 171, 62);
+}
+
+/* Third Feedback */
+.feedback-3{
+    border: groove rgba(0, 0, 0, 0.055);
+    border-width: 1px;
+    width: 26rem;
+    height: 18rem;
+    padding-top: 1rem;
+    border-radius: 25px;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.171);
+}
+
+.rate-star-3 h2{
+    color: rgb(255, 171, 62);
+    margin-bottom: 15px;
+    margin-left: 2rem;
+}
+
+.feedback-3 p{
+    text-align: justify;
+    width: 23rem;
+    margin-top: 2rem;
+    margin-left: 1.8rem;
+    font-size: 20px;
+    color: rgba(0, 0, 0, 0.616);
+}
+
+.feedback-3 .name-3 .location{
+    font-size: 15px;
+    color: rgba(0, 0, 0, 0.616);
+}
+.name-3{
+    margin-top: 20px;
+    padding-left: 1.8rem;
+    padding-top: 0.5rem;
+    border-top: groove rgba(0, 0, 0, 0.062);
+    border-width: 1.8px;
+    font-size: 1.2rem;
+    color: rgb(255, 171, 62);
+}
+
+/* Awards of Company */
+.section-6{
+    background-color: white;
+    height: 50rem;
+}
+.section-6 .sect-6-text-holder{
+    text-align: center;
+    padding-top: 1rem;
+}
+.section-6 .sect-6-text-holder h4{
+    background-color: rgba(247, 188, 80, 0.5);
+    color: rgb(114, 69, 5);
+    width: 8.5rem;
+    height: 2rem;
+    text-align: center;
+    border-radius: 20px;
+    padding-top: 6px;
+    margin-top: 6.5rem;
+    margin-left: 39rem;
+}
+
+.section-6 .sect-6-text-holder h2{
+    font-size: 50px;
+    margin-top: 20px;
+}
+
+.section-6 .sect-6-text-holder p{
+    font-size: 20px;
+    color: rgba(0, 0, 0, 0.616);
+    margin-top: 7px;
+}
+
+/* List of Awards */
+.awards{
+    margin-top: 5rem;
+    margin-left: 7rem;
+}
+
+.awards .first-award-roll{
+    display: flex;
+    gap: 25px;
+}
+
+.first-award-roll .first-award{
+    display: flex;
+    height: 9.2rem;
+    width: 22.5rem;
+    border-radius: 15px;
+    padding: 1.5rem;
+    border: groove rgba(0, 0, 0, 0.096);
+    border-width: 1px;
+}
+
+.first-award-roll .first-award:hover{
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.171);
+    border-color: rgb(255, 171, 62);
+}
+
+.first-award .sparkle{
+    width: 2.7rem;
+    height: 2.5rem;
+    background-color: rgba(247, 188, 80, 0.5);
+    padding: 8.5px;
+    border-radius: 10px;
+}
+
+.first-award img{
+    width: 1.5rem;
+}
+
+.first-award .text{
+    color: rgba(0, 0, 0, 0.808);
+    margin-left: 1.3rem;
+}
+
+.first-award .text p{
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.616);
+    padding-top: 6px;
+}
+
+.first-award .text .year{
+    background-color: rgb(235, 241, 247);
+    width: 2.8rem;
+    height: 1.2rem;
+    padding-left: 6px;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+
+
+.first-award-roll .second-award{
+    display: flex;
+    height: 9.2rem;
+    width: 22.5rem;
+    border-radius: 15px;
+    padding: 1.5rem;
+    border: groove rgba(0, 0, 0, 0.096);
+    border-width: 1px;
+}
+
+.first-award-roll .second-award:hover{
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.171);
+    border-color: rgb(255, 171, 62);
+}
+
+.second-award .sparkle{
+    width: 2.7rem;
+    height: 2.5rem;
+    background-color: rgba(247, 188, 80, 0.5);
+    padding: 8.5px;
+    border-radius: 10px;
+}
+
+.second-award img{
+    width: 1.5rem;
+}
+
+.second-award .text{
+    color: rgba(0, 0, 0, 0.808);
+    margin-left: 1.3rem;
+}
+
+.second-award .text p{
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.616);
+    padding-top: 6px;
+}
+
+.second-award .text .year{
+    background-color: rgb(235, 241, 247);
+    width: 2.8rem;
+    height: 1.2rem;
+    padding-left: 6px;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+
+
+.first-award-roll .third-award{
+    display: flex;
+    height: 9.2rem;
+    width: 22.5rem;
+    border-radius: 15px;
+    padding: 1.5rem;
+    border: groove rgba(0, 0, 0, 0.096);
+    border-width: 1px;
+}
+
+.first-award-roll .third-award:hover{
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.171);
+    border-color: rgb(255, 171, 62);
+}
+
+.third-award .sparkle{
+    width: 2.7rem;
+    height: 2.5rem;
+    background-color: rgba(247, 188, 80, 0.5);
+    padding: 8.5px;
+    border-radius: 10px;
+}
+
+.third-award img{
+    width: 1.5rem;
+}
+
+.third-award .text{
+    color: rgba(0, 0, 0, 0.808);
+    margin-left: 1.3rem;
+}
+
+.third-award .text p{
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.616);
+    padding-top: 6px;
+}
+
+.third-award .text .year{
+    background-color: rgb(235, 241, 247);
+    width: 2.8rem;
+    height: 1.2rem;
+    padding-left: 6px;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+
+/* Second roll of awards */
+.awards .second-award-roll{
+    display: flex;
+    gap: 25px;
+    margin-top: 2rem;
+}
+
+.second-award-roll .forth-award{
+    display: flex;
+    height: 9.2rem;
+    width: 22.5rem;
+    border-radius: 15px;
+    padding: 1.5rem;
+    border: groove rgba(0, 0, 0, 0.096);
+    border-width: 1px;
+}
+
+.second-award-roll .forth-award:hover{
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.171);
+    border-color: rgb(255, 171, 62);
+}
+
+.forth-award .sparkle{
+    width: 2.7rem;
+    height: 2.5rem;
+    background-color: rgba(247, 188, 80, 0.5);
+    padding: 8.5px;
+    border-radius: 10px;
+}
+
+.forth-award img{
+    width: 1.5rem;
+}
+
+.forth-award .text{
+    color: rgba(0, 0, 0, 0.808);
+    margin-left: 1.3rem;
+}
+
+.forth-award .text p{
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.616);
+    padding-top: 6px;
+}
+
+.forth-award .text .year{
+    background-color: rgb(235, 241, 247);
+    width: 2.8rem;
+    height: 1.2rem;
+    padding-left: 6px;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+
+
+.second-award-roll .fifth-award{
+    display: flex;
+    height: 9.2rem;
+    width: 22.5rem;
+    border-radius: 15px;
+    padding: 1.5rem;
+    border: groove rgba(0, 0, 0, 0.096);
+    border-width: 1px;
+}
+
+.second-award-roll .fifth-award:hover{
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.171);
+    border-color: rgb(255, 171, 62);
+}
+
+.fifth-award .sparkle{
+    width: 2.7rem;
+    height: 2.5rem;
+    background-color: rgba(247, 188, 80, 0.5);
+    padding: 8.5px;
+    border-radius: 10px;
+}
+
+.fifth-award img{
+    width: 1.5rem;
+}
+
+.fifth-award .text{
+    color: rgba(0, 0, 0, 0.808);
+    margin-left: 1.3rem;
+}
+
+.fifth-award .text p{
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.616);
+    padding-top: 6px;
+}
+
+.fifth-award .text .year{
+    background-color: rgb(235, 241, 247);
+    width: 2.8rem;
+    height: 1.2rem;
+    padding-left: 6px;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+
+
+.second-award-roll .six-award{
+    display: flex;
+    height: 9.2rem;
+    width: 22.5rem;
+    border-radius: 15px;
+    padding: 1.5rem;
+    border: groove rgba(0, 0, 0, 0.096);
+    border-width: 1px;
+}
+
+.second-award-roll .six-award:hover{
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.171);
+    border-color: rgb(255, 171, 62);
+}
+
+.six-award .sparkle{
+    width: 2.7rem;
+    height: 2.5rem;
+    background-color: rgba(247, 188, 80, 0.5);
+    padding: 8.5px;
+    border-radius: 10px;
+}
+
+.six-award img{
+    width: 1.5rem;
+}
+
+.six-award .text{
+    color: rgba(0, 0, 0, 0.808);
+    margin-left: 1.3rem;
+}
+
+.six-award .text p{
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.616);
+    padding-top: 6px;
+}
+
+.six-award .text .year{
+    background-color: rgb(235, 241, 247);
+    width: 2.8rem;
+    height: 1.2rem;
+    padding-left: 6px;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+
+/* FAQ */
+.section-7{
+    background-color: whitesmoke;
+    height: 51rem;
+}
+.section-7 .sect-7-text-holder{
+    text-align: center;
+    padding-top: 1rem;
+}
+.section-7 .sect-7-text-holder h4{
+    background-color: rgba(247, 188, 80, 0.5);
+    color: rgb(114, 69, 5);
+    width: 5rem;
+    height: 2rem;
+    text-align: center;
+    border-radius: 20px;
+    padding-top: 6px;
+    margin-top: 6.5rem;
+    margin-left: 39rem;
+}
+
+.section-7 .sect-7-text-holder h2{
+    font-size: 50px;
+    margin-top: 20px;
+}
+
+.section-7 .sect-7-text-holder p{
+    font-size: 20px;
+    color: rgba(0, 0, 0, 0.616);
+    margin-top: 7px;
+}
+
+
+.faq {
+  width: 90%;
+  max-width: 600px;
+  margin: 50px auto;
+}
+
+.faq-item {
+  background: rgba(189, 178, 178, 0.5);
+  border-radius: 12px;
+  margin-bottom: 15px;
+  padding: 0;
+  overflow: hidden;
+}
+
+
+summary {
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+summary {
+  padding: 15px 20px;
+  color: black;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+summary:hover {
+  background: #142c4a;
+  color: white;
+}
+
+
+.icon::before {
+  content: "+";
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+details[open] .icon::before {
+  content: "×";
+  transform: rotate(180deg);
+}
+
+.faq-item p {
+  color: black;
+  padding: 0 20px 15px;
+  margin: 0;
+  line-height: 1.5;
+}
+
+
+@media (max-width: 768px) {
+  .section-4 .sect-4-text-holder h4 {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .works {
+    margin-left: 0;
+    flex-direction: column;
+    align-items: center;
+  }
+  .roll-1-work {
+    border-right: none;
+    border-bottom: groove rgba(0, 0, 0, 0.281);
+    border-bottom-width: 1px;
+    width: auto;
+    height: auto;
+    margin-left: 0;
+    padding-bottom: 2rem;
+  }
+  .roll-2-work {
+    margin-left: 0;
+    margin-top: 2rem;
+  }
+}
+
+@media (max-width: 1200px) {
+  /* Adjust styles for large desktops */
+}
+
+@media (max-width: 992px) {
+  /* Adjust styles for desktops */
+}
+@media(max-width: 768px){
+.feedback-container .feedbacks {
+    flex-direction: column;
+    align-items: center;
+  }
+  .awards {
+    margin-left: 0;
+  }
+  .awards .first-award-roll {
+    flex-direction: column;
+    align-items: center;
+  }
+  .info-text-holder h4 {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media(max-width: 576px){
+.section-5 .sect-5-text-holder h2 {
+    font-size: 30px;
+  }
+  .section-5 .sect-5-text-holder p {
+    font-size: 16px;
+  }
+  .section-6 .sect-6-text-holder h2 {
+    font-size: 30px;
+  }
+  .section-6 .sect-6-text-holder p {
+    font-size: 16px;
+  }
+  .info-text-holder h2 {
+    font-size: 30px;
+  }
+  .info-text-holder p {
+    font-size: 16px;
+  }
+}  
